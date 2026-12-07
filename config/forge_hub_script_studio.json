@@ -1,0 +1,7 @@
+{
+  "package": "forge-hub-script-studio",
+  "target": "Forge Hub",
+  "version": "v2.7.1",
+  "arch": "x86_64",
+  "salt": "04a136"
+}
